@@ -1,0 +1,31 @@
+.page-loader {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+}
+
+.page-loader__logo {
+  display: flex;
+  gap: 6px;
+  padding: 18px 22px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--brand-1), var(--brand-2));
+  box-shadow: var(--shadow);
+}
+
+.page-loader__logo span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+  animation: bounce-dot 1s infinite;
+}
+
+.page-loader__logo span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.page-loader__logo span:nth-child(3) {
+  animation-delay: 0.3s;
+}

@@ -1,0 +1,33 @@
+.avatar {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  user-select: none;
+}
+
+.avatar--square {
+  border-radius: 30%;
+}
+
+.avatar__dot {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: 30%;
+  height: 30%;
+  min-width: 9px;
+  min-height: 9px;
+  border-radius: 50%;
+  background: #9ca3af;
+  border: 2px solid var(--surface);
+}
+
+.avatar__dot--on {
+  background: #10b981;
+  animation: ring 1.2s ease-out;
+}

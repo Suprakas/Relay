@@ -1,0 +1,78 @@
+.auth-form {
+  display: grid;
+  gap: 14px;
+}
+
+.auth-form--shake {
+  animation: shake 0.4s;
+}
+
+.auth-form__password {
+  position: relative;
+}
+
+.auth-form__password .field__input {
+  padding-right: 44px;
+}
+
+.auth-form__eye {
+  position: absolute;
+  right: 8px;
+  top: 30px;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+}
+
+.auth-form__colors {
+  display: flex;
+  gap: 10px;
+}
+
+.auth-form__color {
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  transition: transform 0.15s;
+}
+
+.auth-form__color.is-on {
+  box-shadow: 0 0 0 3px var(--surface), 0 0 0 5px var(--accent);
+  transform: scale(1.1);
+}
+
+.auth-form__submit {
+  margin-top: 4px;
+  padding: 13px;
+  font-size: 15px;
+}
+
+.auth-form__demo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1.5px dashed color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: 14px;
+  background: var(--accent-soft);
+  font-size: 13px;
+  color: var(--accent-text);
+}
+
+.auth-form__demo div {
+  display: grid;
+}
+
+.auth-form__demo-btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 7px 12px;
+  background: var(--surface);
+  color: var(--accent-text);
+  font-weight: 800;
+  white-space: nowrap;
+}
