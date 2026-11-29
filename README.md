@@ -2,7 +2,7 @@
 
 A real-time team chat app: public channels, private messages, typing indicators, live presence, emoji reactions and reliable delivery across reconnects.
 
-**Live demo:** https://relay-chat.vercel.app &nbsp;·&nbsp; **API:** https://relay-api.onrender.com/api/health
+**Live demo:** https://relay-chatapp.vercel.app  ·  **API:** https://relay-api-su3t.onrender.com/api/health &nbsp;·&nbsp; **API:** https://relay-api.onrender.com/api/health
 Demo login: `priya@relay.dev` / `Demo@2026` (open a second browser as `rahul@relay.dev` to watch messages arrive live).
 
 > The API runs on Render's free tier, so the first request after a quiet period can take ~30–50 s while the server wakes up.
