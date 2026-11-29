@@ -1,0 +1,14 @@
+.conn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  animation: fade-up 0.25s ease-out;
+}
+
+.conn--info { background: var(--accent-soft); color: var(--accent-text); }
+.conn--warn { background: var(--warning-soft); color: var(--warning); }
+.conn--danger { background: var(--danger-soft); color: var(--danger); }
+.conn--ok { background: var(--success-soft); color: var(--success); }

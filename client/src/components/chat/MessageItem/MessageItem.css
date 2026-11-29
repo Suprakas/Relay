@@ -1,0 +1,148 @@
+.msg {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin-top: 3px;
+}
+
+.msg--fresh {
+  animation: slide-in 0.28s ease-out;
+}
+
+.msg--first {
+  margin-top: 12px;
+}
+
+.msg--mine {
+  justify-content: flex-end;
+}
+
+.msg--mine.msg--fresh {
+  animation: pop-in 0.32s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.msg__avatar {
+  width: 34px;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+
+.msg__stack {
+  display: flex;
+  flex-direction: column;
+  max-width: min(560px, 78%);
+}
+
+.msg--mine .msg__stack {
+  align-items: flex-end;
+}
+
+.msg__bubble {
+  position: relative;
+  padding: 9px 14px 7px;
+  border-radius: 18px 18px 18px 6px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.msg--mine .msg__bubble {
+  color: #fff;
+  border-radius: 18px 18px 6px 18px;
+  background: linear-gradient(135deg, var(--brand-1), var(--brand-2));
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--brand-2) 25%, transparent);
+}
+
+.msg__bubble--failed {
+  opacity: 0.75;
+}
+
+.msg__name {
+  margin-bottom: 2px;
+  font-size: 12.5px;
+  font-weight: 800;
+}
+
+.avatar-text--violet { color: var(--avatar-violet); }
+.avatar-text--pink { color: var(--avatar-pink); }
+.avatar-text--green { color: var(--avatar-green); }
+.avatar-text--amber { color: var(--avatar-amber); }
+.avatar-text--sky { color: var(--avatar-sky); }
+
+.msg__meta {
+  float: right;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 6px 0 0 10px;
+  font-size: 11px;
+  color: var(--text-3);
+}
+
+.msg--mine .msg__meta {
+  color: rgb(255 255 255 / 0.8);
+}
+
+.msg__status--sending {
+  animation: spin 2s linear infinite;
+  display: inline-block;
+}
+
+.msg__react {
+  position: absolute;
+  top: 50%;
+  right: -38px;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  font-size: 15px;
+  opacity: 0;
+  transform: translateY(-50%) scale(0.8);
+  transition: opacity 0.15s, transform 0.15s;
+}
+
+.msg--mine .msg__react {
+  right: auto;
+  left: -38px;
+}
+
+.msg__bubble:hover .msg__react,
+.msg__react:focus-visible {
+  opacity: 1;
+  transform: translateY(-50%) scale(1);
+}
+
+.msg__failed {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--danger);
+}
+
+.msg__failed button {
+  border: 0;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-weight: 800;
+}
+
+/* Touch screens react with a long press instead of hover. */
+@media (hover: none) {
+  .msg__react {
+    display: none;
+  }
+
+  .msg__bubble {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}

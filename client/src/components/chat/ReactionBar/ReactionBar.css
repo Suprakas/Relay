@@ -1,0 +1,30 @@
+.reaction-bar {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  z-index: 5;
+  display: flex;
+  gap: 2px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  animation: pop-in 0.18s ease-out;
+}
+
+.reaction-bar--start { left: 0; }
+.reaction-bar--end { right: 0; }
+
+.reaction-bar button {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  font-size: 21px;
+  animation: pop-in 0.25s cubic-bezier(0.2, 1.5, 0.4, 1) both;
+  transition: transform 0.12s;
+}
+
+.reaction-bar button:hover {
+  transform: scale(1.3);
+}

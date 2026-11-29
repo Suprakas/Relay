@@ -1,0 +1,97 @@
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.chat-header__back {
+  display: none;
+  font-size: 22px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.chat-header__text {
+  flex: 1;
+  min-width: 0;
+}
+
+.chat-header__title {
+  font-size: 17px;
+  font-weight: 800;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chat-header__sub {
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+.chat-header__sub--online {
+  color: var(--success);
+  font-weight: 700;
+}
+
+.chat-header__sub--typing {
+  color: var(--accent-text);
+  font-weight: 700;
+  font-style: italic;
+}
+
+.chat-header__members {
+  display: flex;
+}
+
+.chat-header__members .avatar {
+  margin-left: -8px;
+  box-shadow: 0 0 0 2px var(--surface);
+}
+
+.chat-header__leave {
+  border: 1.5px solid var(--border-strong);
+  border-radius: 10px;
+  padding: 6px 12px;
+  background: var(--surface);
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--text-2);
+}
+
+.chat-header__leave:hover {
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+@media (max-width: 767px) {
+  .chat-header {
+    padding: calc(12px + env(safe-area-inset-top)) 14px 12px;
+    color: #fff;
+    border-bottom: 0;
+    background: linear-gradient(135deg, var(--side-2), var(--brand-2));
+  }
+
+  .chat-header__back {
+    display: block;
+  }
+
+  .chat-header__sub,
+  .chat-header__sub--online,
+  .chat-header__sub--typing {
+    color: rgb(255 255 255 / 0.85);
+  }
+
+  .chat-header__members {
+    display: none;
+  }
+
+  .chat-header__leave {
+    background: rgb(255 255 255 / 0.16);
+    border-color: transparent;
+    color: #fff;
+  }
+}

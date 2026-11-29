@@ -1,0 +1,78 @@
+.composer {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin: 0 16px 16px;
+  padding: 8px 8px 8px 10px;
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.composer__emoji {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  font-size: 22px;
+  transition: transform 0.15s, background 0.15s;
+}
+
+.composer__emoji:hover,
+.composer__emoji.is-on {
+  background: var(--accent-soft);
+  transform: rotate(-8deg) scale(1.05);
+}
+
+.composer__input {
+  flex: 1;
+  min-height: 40px;
+  max-height: 140px;
+  padding: 9px 4px;
+  border: 0;
+  outline: none;
+  resize: none;
+  background: transparent;
+  line-height: 1.45;
+}
+
+.composer__input::placeholder {
+  color: var(--text-3);
+}
+
+.composer__send {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 14px;
+  color: #fff;
+  font-size: 18px;
+  background: linear-gradient(135deg, var(--brand-1), var(--brand-2));
+  box-shadow: 0 8px 18px color-mix(in srgb, var(--brand-2) 35%, transparent);
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+.composer__send:active:not(:disabled) {
+  transform: translateX(3px) scale(0.92);
+}
+
+.composer__send:disabled {
+  opacity: 0.45;
+  box-shadow: none;
+  cursor: default;
+}
+
+@media (max-width: 767px) {
+  .composer {
+    margin: 0 10px calc(10px + env(safe-area-inset-bottom));
+    border-radius: 26px;
+  }
+
+  .composer__send {
+    border-radius: 50%;
+  }
+}

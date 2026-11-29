@@ -1,0 +1,42 @@
+.empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+  text-align: center;
+  animation: fade-up 0.3s ease-out;
+}
+
+.empty__icon {
+  width: 80px;
+  height: 80px;
+  display: grid;
+  place-items: center;
+  border-radius: 26px;
+  font-size: 38px;
+  background: linear-gradient(135deg, var(--brand-1), var(--brand-2));
+  box-shadow: 0 14px 30px color-mix(in srgb, var(--brand-2) 35%, transparent);
+  animation: float 4s ease-in-out infinite;
+}
+
+.empty__title {
+  margin-top: 16px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.empty__text {
+  margin-top: 6px;
+  max-width: 340px;
+  color: var(--text-2);
+}
+
+.empty__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+}
