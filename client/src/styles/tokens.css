@@ -1,0 +1,161 @@
+/* Design tokens. Each theme only changes these variables. */
+:root,
+[data-theme='aurora'] {
+  --brand-1: #7c3aed;
+  --brand-2: #db2777;
+  --brand-deep: #4c1d95;
+  --side-1: #4c1d95;
+  --side-2: #6d28d9;
+  --side-3: #a21caf;
+  --accent: #7c3aed;
+  --accent-text: #6d28d9;
+  --accent-soft: #ede9fe;
+  --highlight: #fde68a;
+
+  --bg: #f6f3fd;
+  --surface: #ffffff;
+  --surface-2: #faf8ff;
+  --surface-3: #f3effc;
+  --text: #1d1830;
+  --text-2: #5b5472;
+  --text-3: #8b84a3;
+  --border: #ece7fb;
+  --border-strong: #ddd6f3;
+  --on-side: #f5f3ff;
+  --on-side-2: #ddd6fe;
+  --wash-1: #f5d0fe66;
+  --wash-2: #c7d2fe66;
+
+  --success: #059669;
+  --success-soft: #d1fae5;
+  --warning: #b45309;
+  --warning-soft: #fef3c7;
+  --danger: #e11d48;
+  --danger-soft: #ffe4e6;
+
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --shadow-sm: 0 2px 8px rgb(30 20 60 / 0.06);
+  --shadow: 0 8px 24px rgb(76 29 149 / 0.12);
+  --shadow-lg: 0 24px 60px rgb(20 10 50 / 0.25);
+  --font: 'Inter', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+
+  color-scheme: light;
+}
+
+[data-theme='ocean'] {
+  --brand-1: #0284c7;
+  --brand-2: #0d9488;
+  --brand-deep: #0c4a6e;
+  --side-1: #0c4a6e;
+  --side-2: #0369a1;
+  --side-3: #0f766e;
+  --accent: #0284c7;
+  --accent-text: #0369a1;
+  --accent-soft: #e0f2fe;
+  --highlight: #a7f3d0;
+  --bg: #f0f7fb;
+  --surface-2: #f6fbfd;
+  --surface-3: #e8f3f9;
+  --border: #dbeaf3;
+  --border-strong: #c8dfec;
+  --on-side: #f0f9ff;
+  --on-side-2: #bae6fd;
+  --wash-1: #bae6fd66;
+  --wash-2: #99f6e466;
+}
+
+[data-theme='sunset'] {
+  --brand-1: #ea580c;
+  --brand-2: #e11d48;
+  --brand-deep: #7c2d12;
+  --side-1: #7c2d12;
+  --side-2: #c2410c;
+  --side-3: #be123c;
+  --accent: #ea580c;
+  --accent-text: #c2410c;
+  --accent-soft: #ffedd5;
+  --highlight: #fde68a;
+  --bg: #fdf5f0;
+  --surface-2: #fffaf6;
+  --surface-3: #fcefe6;
+  --border: #f6e3d7;
+  --border-strong: #efd2c0;
+  --on-side: #fff7ed;
+  --on-side-2: #fed7aa;
+  --wash-1: #fecdd366;
+  --wash-2: #fed7aa66;
+}
+
+[data-theme='forest'] {
+  --brand-1: #16a34a;
+  --brand-2: #65a30d;
+  --brand-deep: #14532d;
+  --side-1: #14532d;
+  --side-2: #15803d;
+  --side-3: #4d7c0f;
+  --accent: #16a34a;
+  --accent-text: #15803d;
+  --accent-soft: #dcfce7;
+  --highlight: #fef08a;
+  --bg: #f2f8f2;
+  --surface-2: #f7fcf7;
+  --surface-3: #e9f4ea;
+  --border: #dcecdd;
+  --border-strong: #c9e2cb;
+  --on-side: #f0fdf4;
+  --on-side-2: #bbf7d0;
+  --wash-1: #bbf7d066;
+  --wash-2: #d9f99d66;
+}
+
+[data-theme='midnight'] {
+  --brand-1: #8b5cf6;
+  --brand-2: #ec4899;
+  --brand-deep: #1e1b2e;
+  --side-1: #15121f;
+  --side-2: #1c1830;
+  --side-3: #241c3a;
+  --accent: #a78bfa;
+  --accent-text: #c4b5fd;
+  --accent-soft: #2e2650;
+  --highlight: #fbcfe8;
+  --bg: #0f0d17;
+  --surface: #1a1726;
+  --surface-2: #151220;
+  --surface-3: #221e33;
+  --text: #ede9fe;
+  --text-2: #b8b2cf;
+  --text-3: #8a83a3;
+  --border: #2a2540;
+  --border-strong: #3a3356;
+  --on-side: #ede9fe;
+  --on-side-2: #a5a0c0;
+  --wash-1: #7c3aed22;
+  --wash-2: #db277718;
+  --success: #34d399;
+  --success-soft: #064e3b;
+  --warning: #fbbf24;
+  --warning-soft: #451a03;
+  --danger: #fb7185;
+  --danger-soft: #4c0519;
+  --shadow-sm: 0 2px 8px rgb(0 0 0 / 0.3);
+  --shadow: 0 8px 24px rgb(0 0 0 / 0.4);
+  color-scheme: dark;
+}
+
+/* Avatar colours stay the same in every theme. */
+:root {
+  --avatar-violet: #8b5cf6;
+  --avatar-pink: #ec4899;
+  --avatar-green: #10b981;
+  --avatar-amber: #f59e0b;
+  --avatar-sky: #0ea5e9;
+}
+
+.avatar--violet { background: var(--avatar-violet); }
+.avatar--pink { background: var(--avatar-pink); }
+.avatar--green { background: var(--avatar-green); }
+.avatar--amber { background: var(--avatar-amber); }
+.avatar--sky { background: var(--avatar-sky); }
